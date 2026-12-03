@@ -30,9 +30,13 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 
 
 /* Ambiance légère et mouvement lié au défilement. */
-.nav .logo-3d{perspective:650px;flex-shrink:0;min-height:54px}
-.logo-3d>.logo-3d-mark{display:inline-flex;align-items:center;color:var(--ink);border:0;padding:0;margin:0;line-height:1;letter-spacing:-4px;transform-origin:center;transform:translateY(var(--logo-lift,0px)) rotateY(var(--logo-angle,0deg));transition:transform .45s ease-out}
-.logo-3d-mark>span{color:var(--red);border:3px solid var(--red);line-height:.92;margin-left:3px;padding:2px 3px 2px 0;letter-spacing:-5px}
+.logo{font-size:52px;letter-spacing:-3px;flex-shrink:0}
+.nav .logo-3d{perspective:650px;flex-shrink:0;min-height:62px}
+.logo-3d>.logo-3d-mark{display:inline-flex;align-items:center;color:var(--ink);border:0;padding:0;margin:0;line-height:1;letter-spacing:-3px;transform-origin:center;transform:translateY(var(--logo-lift,0px));transition:transform .45s ease-out}
+.logo:not(.logo-3d)>span,.logo-3d-mark>span{color:var(--red);border:3.5px solid var(--red);width:1.18em;height:1.18em;flex:0 0 1.18em;display:inline-flex;align-items:center;justify-content:center;gap:.065em;line-height:1;margin-left:5px;padding:0;letter-spacing:0;box-shadow:3px 3px 0 #de342d16}
+.logo-ip>.logo-ip-letters{display:inline-flex;align-items:center;gap:.025em;flex:none;font-family:'Arial Black',Arial,sans-serif;font-size:1em;font-weight:900;line-height:1;letter-spacing:0;transform:translateY(-.04em) scaleX(.8);-webkit-text-stroke:.012em currentColor}
+.logo-ip-letters>span{display:block}
+@media(max-width:700px){.logo{font-size:42px}.nav .logo-3d{min-height:50px}.logo:not(.logo-3d)>span,.logo-3d-mark>span{border-width:3px;box-shadow:2px 2px 0 #de342d16}}
 .logo-3d-mark>small{font-size:9px;letter-spacing:2px;writing-mode:vertical-rl;margin-left:5px}
 body::before{inset:-35px;transform:translateY(var(--background-shift,0px)) scale(1.03);transition:transform .6s ease-out;animation:glass-light 18s ease-in-out infinite}
 @keyframes glass-light{0%,100%{opacity:.16}50%{opacity:.24}}
@@ -68,3 +72,11 @@ header{transition:box-shadow .35s ease,background .35s ease}header.is-scrolled{b
 
 .company-info{padding-top:52px;padding-bottom:45px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 60px}.company-info-heading h2{font-size:30px}.company-info-heading>p:last-child{color:var(--muted);margin-top:20px;font-size:16px}.company-facts{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 25px}.company-facts>div{min-width:0;border-bottom:1px solid var(--line);padding-bottom:13px}.company-facts dt{font-size:13px;color:var(--muted);margin-bottom:6px}.company-facts dd{margin:0;font-size:15px;font-weight:600;overflow-wrap:anywhere}.company-source{grid-column:1/-1;font-size:12px;color:var(--muted);margin:0}.company-source a{text-decoration:underline;text-underline-offset:3px}.footer-bottom{flex-wrap:wrap}
 @media(max-width:700px){.company-info{grid-template-columns:1fr;gap:25px;padding-top:35px;padding-bottom:35px}.company-info-heading h2{font-size:26px}.company-facts{grid-template-columns:1fr}.hero-copy>.eyebrow{letter-spacing:1px;flex-wrap:wrap}}
+
+.brochure-section{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr);align-items:center;gap:80px;border-top:1px solid var(--line)}
+.brochure-cover{display:block;max-width:275px;transform:rotate(-3deg);box-shadow:0 16px 40px #191a1d24;transition:transform .2s}
+.brochure-cover:hover{transform:rotate(0)}
+.brochure-cover img{display:block;width:100%;height:auto}
+.brochure-copy>p:not(.eyebrow){max-width:540px;line-height:1.75;color:var(--muted);margin:24px 0}
+.brochure-copy .actions{flex-wrap:wrap}
+@media(max-width:700px){.brochure-section{grid-template-columns:1fr;gap:35px}.brochure-cover{max-width:190px;margin:0 auto}.brochure-copy h2{font-size:32px}}

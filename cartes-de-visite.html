@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cartes de visite — EGIP</title>
+  <style>
+    :root{font-family:Arial,sans-serif;color:#202323;background:#f4f5f3}*{box-sizing:border-box}body{margin:0}a{color:inherit}header{background:white;border-bottom:1px solid #ddd;padding:24px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:28px;font-weight:900;text-decoration:none;letter-spacing:-1px}.brand span{color:#de342d}header>a:last-child{font-size:15px}main{max-width:1260px;margin:auto;padding:54px 24px}h1{font-size:clamp(30px,4vw,44px);letter-spacing:-1.5px;margin:0 0 16px}.intro{color:#606664;line-height:1.7;max-width:760px;margin-bottom:36px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}article{min-width:0}h2{font-size:21px;margin:0 0 7px}.role{font-size:16px;color:#6a6c6b;margin:0 0 20px}.preview{background:white;padding:18px;border:1px solid #ddd;box-shadow:0 12px 35px #2023230b}.preview img{width:100%;height:auto;display:block}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.button,button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:13px 20px;border-radius:3px;background:#de342d;color:white;border:0;font:700 15px Arial,sans-serif;text-decoration:none;cursor:pointer}.secondary{background:white;color:#202323;border:1px solid #ccc}a:focus-visible,button:focus-visible{outline:3px solid #202323;outline-offset:4px}.printing{margin-top:38px;border-top:1px solid #d7dad5;padding-top:24px;color:#606664;line-height:1.7}.printing p{margin:8px 0}.printing strong{color:#202323}.print-button{margin-top:12px;background:#202323}.size{font-size:14px;margin-top:13px;color:#606664}@media(max-width:760px){.cards{grid-template-columns:1fr;gap:40px}main{padding:32px 20px}.preview{padding:10px}header{padding:20px}.actions .button{flex:1}}
+    @page{size:85mm 55mm;margin:0}@media print{html,body{width:85mm;margin:0;background:white}header,h1,.intro,h2,.role,.actions,.printing,.size{display:none!important}main{padding:0;margin:0;width:85mm;max-width:none}.cards{display:block}article{margin:0;width:85mm;height:55mm;break-after:page;page-break-after:always}article:last-child{break-after:auto;page-break-after:auto}.preview{padding:0;border:0;box-shadow:none;width:85mm;height:55mm}.preview img{width:85mm;height:55mm}}
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="index.html" aria-label="EGIP, accueil"><img src="logo-egip-georama.png" alt="EGIP SARL" width="1600" height="718" style="height:1.48em;width:auto;display:block"></a><a href="index.html">Retour au site</a></header>
+  <main>
+    <h1>Cartes de visite EGIP</h1>
+    <p class="intro">Deux cartes au format standard <strong>85 × 55 mm</strong>, disponibles en PNG haute définition à <strong>300 dpi</strong>. Les numéros de téléphone et l’adresse postale sont ceux d’EGIP.</p>
+    <div class="cards">
+      <article>
+        <h2>Gérard BERING</h2><p class="role">PDG · <a href="mailto:gerard.bering@egipsarl.fr">gerard.bering@egipsarl.fr</a></p>
+        <div class="preview"><img src="cartes-de-visite/gerard-bering-pdg.png" width="1004" height="650" alt="Carte de visite EGIP de Gérard BERING, PDG. Téléphone : 01 69 00 58 57. E-mail : gerard.bering@egipsarl.fr. Adresse : 112 avenue de Paris, 94300 Vincennes."></div>
+        <div class="actions"><a class="button" href="cartes-de-visite/gerard-bering-pdg.png" download="EGIP-Gerard-BERING-PDG.png">Télécharger le PNG</a><a class="button secondary" href="cartes-de-visite/gerard-bering-pdg.png" target="_blank" rel="noopener">Voir en grand</a></div>
+        <p class="size">85 × 55 mm · 1 004 × 650 pixels · 300 dpi</p>
+      </article>
+      <article>
+        <h2>Lenaic BERING</h2><p class="role">Directeur · <a href="mailto:lenaic.bering@egipsarl.fr">lenaic.bering@egipsarl.fr</a></p>
+        <div class="preview"><img src="cartes-de-visite/lenaic-bering-directeur.png" width="1004" height="650" alt="Carte de visite EGIP de Lenaic BERING, directeur. Téléphone : 01 69 00 58 57. E-mail : lenaic.bering@egipsarl.fr. Adresse : 112 avenue de Paris, 94300 Vincennes."></div>
+        <div class="actions"><a class="button" href="cartes-de-visite/lenaic-bering-directeur.png" download="EGIP-Lenaic-BERING-Directeur.png">Télécharger le PNG</a><a class="button secondary" href="cartes-de-visite/lenaic-bering-directeur.png" target="_blank" rel="noopener">Voir en grand</a></div>
+        <p class="size">85 × 55 mm · 1 004 × 650 pixels · 300 dpi</p>
+      </article>
+    </div>
+    <div class="printing"><p><strong>Pour conserver la taille réelle :</strong> imprimez à 100 %, sans ajustement automatique. Chaque carte mesure 85 × 55 mm.</p><p>Les PNG sont au format fini, sans fond perdu. Un imprimeur peut demander une version avec fond perdu selon son gabarit.</p><button class="print-button" type="button" onclick="window.print()">Imprimer à taille réelle</button></div>
+  </main>
+</body>
+</html>
