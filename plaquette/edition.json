@@ -1,0 +1,118 @@
+[
+  {
+    "id": "entreprise",
+    "nav": "L’entreprise",
+    "title": "Le mot du président",
+    "intro": "Protéger un site, c’est avant tout comprendre ce qui s’y passe, écouter celles et ceux qui y travaillent et organiser une présence attentive au quotidien.",
+    "image": "accueil",
+    "alt": "Une agente accueille une visiteuse qui présente son badge au portillon d’un immeuble de bureaux.",
+    "caption": "Contrôle d’accès à l’accueil d’un immeuble de bureaux.",
+    "items": [
+      {
+        "title": "Une sécurité adaptée à votre réalité",
+        "body": "Depuis 2005, EGIP accompagne les entreprises, les professionnels et les particuliers dans la protection de leurs locaux, de leurs équipes et de leurs biens. Chaque environnement possède ses contraintes : des accès à surveiller, des horaires particuliers, des visiteurs à accueillir ou des zones sensibles à protéger. Notre approche commence par cette compréhension du terrain, afin de construire avec vous une prestation adaptée à vos besoins."
+      },
+      {
+        "title": "L’humain au cœur de la mission",
+        "body": "Je suis convaincu que la qualité d’une prestation de sécurité repose sur la vigilance des agents, la clarté des consignes et le dialogue avec le client. Une présence professionnelle se reconnaît dans les gestes du quotidien : contrôler un accès avec courtoisie, effectuer une ronde avec attention, repérer une anomalie et transmettre une information précise. Ces actions donnent tout leur sens à notre métier."
+      },
+      {
+        "title": "Un engagement qui se construit dans la durée",
+        "body": "La surveillance humaine et les équipements techniques doivent se compléter. Leur organisation demande des responsabilités définies, des interlocuteurs identifiés et des procédures comprises par chacun. Nous souhaitons établir avec vous une relation de proximité, fondée sur l’écoute et sur des échanges réguliers autour des besoins de votre site. Notre ambition est de vous apporter un accompagnement sérieux et de faire évoluer la mission avec votre activité."
+      },
+      {
+        "title": "La sécurité avant tout.",
+        "body": "C’est dans cet esprit que je souhaite poursuivre le développement d’EGIP : avec exigence, disponibilité et respect des personnes. Je vous remercie de l’intérêt que vous portez à notre entreprise et de la confiance que vous nous accordez. Ensemble, préparons une protection attentive à votre quotidien."
+      }
+    ]
+  },
+  {
+    "id": "missions",
+    "nav": "Les missions",
+    "title": "La surveillance sur le terrain",
+    "intro": "À l’entrée, en ronde ou à la fermeture, chaque poste répond à un besoin précis. Le périmètre et les horaires sont convenus avec vous.",
+    "image": "incendie",
+    "alt": "Un agent effectue un contrôle visuel d’un extincteur dans un couloir.",
+    "caption": "Prévention incendie lors d’une ronde dans un bâtiment.",
+    "items": [
+      {
+        "title": "Gardiennage et rondes",
+        "body": "Assurer l’ouverture et la fermeture, vérifier les locaux pendant les rondes et signaler toute anomalie selon les consignes."
+      },
+      {
+        "title": "Accueil et contrôle d’accès",
+        "body": "Vérifier les badges, orienter les visiteurs, tenir le standard et suivre les entrées et sorties de marchandises."
+      },
+      {
+        "title": "Sécurité événementielle",
+        "body": "Accueillir les participants, filtrer les entrées prévues et orienter les flux aux points de passage."
+      },
+      {
+        "title": "Surveillance de chantier",
+        "body": "Surveiller les accès aux zones de travaux et aux espaces de stockage pendant les plages convenues."
+      },
+      {
+        "title": "Prévention incendie",
+        "body": "Vérifier la disponibilité des issues de secours et l’état apparent des extincteurs et des robinets d’incendie armés (RIA)."
+      },
+      {
+        "title": "Après une effraction",
+        "body": "Alerter les interlocuteurs désignés et assurer la surveillance de la zone concernée selon les mesures convenues."
+      }
+    ]
+  },
+  {
+    "id": "equipements",
+    "nav": "Les équipements",
+    "title": "Détecter, observer, alerter",
+    "intro": "Les équipements complètent la présence humaine. Pour chaque dispositif, nous précisons la zone concernée et la conduite à tenir lorsqu’un signal est reçu.",
+    "image": "supervision",
+    "alt": "Depuis un poste de sécurité, un opérateur observe les vues de plusieurs espaces d’un bâtiment.",
+    "caption": "Observation des espaces surveillés depuis un poste de sécurité.",
+    "items": [
+      {
+        "title": "Alarme anti-intrusion",
+        "body": "Signaler une ouverture ou une présence dans une zone surveillée lorsque l’alarme est en service."
+      },
+      {
+        "title": "Vidéosurveillance",
+        "body": "Observer les accès et les espaces prévus, puis transmettre les éléments utiles si une anomalie apparaît."
+      },
+      {
+        "title": "Détection incendie",
+        "body": "Repérer un signal du système de sécurité incendie (SSI) et suivre les consignes d’alerte du bâtiment."
+      },
+      {
+        "title": "Contrôle d’accès",
+        "body": "Associer les droits d’entrée aux zones autorisées et prévoir un contrôle humain si un équipement est indisponible."
+      }
+    ]
+  },
+  {
+    "id": "methode",
+    "nav": "La méthode",
+    "title": "Préparer et suivre la mission",
+    "intro": "Vos horaires d’activité, vos locaux et vos interlocuteurs servent de point de départ. Quatre étapes organisent le travail avec vos équipes.",
+    "image": "briefing",
+    "alt": "Deux professionnels préparent une mission en examinant ensemble le plan d’un bâtiment.",
+    "caption": "Repérage des accès et préparation des consignes avant la prise de poste.",
+    "items": [
+      {
+        "title": "Comprendre le site",
+        "body": "Identifier les entrées, les zones sensibles, les périodes de forte activité et les besoins hors ouverture."
+      },
+      {
+        "title": "Définir les consignes",
+        "body": "Convenir des postes, des rondes, des moyens techniques et des contacts à joindre en cas d’alerte."
+      },
+      {
+        "title": "Assurer la mission",
+        "body": "Appliquer les consignes de surveillance et transmettre les faits observés aux interlocuteurs désignés."
+      },
+      {
+        "title": "Ajuster le dispositif",
+        "body": "Faire le point avec vous et revoir les consignes si les horaires, les accès ou l’usage des locaux évoluent."
+      }
+    ]
+  }
+]
